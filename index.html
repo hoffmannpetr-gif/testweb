@@ -1,49 +1,91 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="styly.css" type="text/css">
-    <title>Duloc</title>
+    <link rel="stylesheet" href="styles.css" type="text/css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <title>Kaple sv. Jana Nepomuckého</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <div class="hlavicka">
-            <h1>Duloc</h1>
-            <div>   To je prima plac</div>
+    <nav>
+        <div id="nav-hlavicka">
+            <button type="button" id="hamburger" aria-label="Otevřít nebo zavřít menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 115" width="64" height="74" aria-label="Symbol štítu s kostelem">
+                <g fill="none" stroke="#3b4d38" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+                <!-- Štít -->
+                <path d="M12 10 H88 V58 C88 82 68 98 50 106 C32 98 12 82 12 58 Z" />
+                <!-- Kříž -->
+                <path d="M50 22 V36 M44 28 H56" />
+                <!-- Střecha a stěny kostela -->
+                <path d="M28 54 L50 36 L72 54 V78 H28 Z" />
+                <!-- Vchod / oblouk -->
+                <path d="M44 78 V64 A6 6 0 0 1 56 64 V78" />
+                </g>
+            </svg>
+            <p class="logotext">Kaple <br>"Na Kopečku"</p>
+            <p class="logopodtext">Sv. Jan Nepomucký</p>          
         </div>
+        <div id="nav-odkazy">
+            <ul class="menu">
+                <li><a href="index.html">Hlavní stránka</a></li>
+                <li><a href="aktuality.html">Aktuality</a></li>
+                <li><a href="historie.html">Historie</a></li>
+                <li><a href="pout.html">Kopečková pouť</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="obsah">
+    <header>
+        
     </header>
-
-    <body>
-        <h2>Oblíbené odkazy</h2>    
-            <a href="">IS MUNI</a>
-            <a href="">Moodlinka</a>
-        <h2>Poznámky</h2>
-        <div class="notes">
-            <div class="text-block">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla faucibus porttitor vehicula. Suspendisse a eros sit amet nisl faucibus accumsan elementum nec arcu. Proin hendrerit mauris convallis mi maximus, ac pharetra est egestas. Donec et nibh in nulla tempor rutrum at id purus. Maecenas efficitur, mi vulputate hendrerit ultricies, nulla augue pellentesque orci, ac facilisis mi tellus a mi. Sed vehicula nulla vitae erat tempor, nec laoreet est lobortis. Mauris ac sapien pulvinar, porttitor felis id, vulputate nibh.</p>
-            </div>
-            <div class="text-block">    
-                <p>Donec a convallis lectus, vel posuere augue. Curabitur pulvinar velit interdum, vestibulum sem non, varius ante. Aenean ultrices, leo vitae sodales finibus, est lacus gravida turpis, et lacinia odio nisl in metus. Pellentesque et tellus sagittis, accumsan ligula at, lacinia nisl. Aliquam sollicitudin lacus nec tempus fermentum. Phasellus porta massa a urna cursus, ut blandit nibh tristique. In hac habitasse platea dictumst. Nulla non neque felis. Sed imperdiet massa vel pretium bibendum. Vivamus dictum felis non arcu hendrerit, sit amet tincidunt tortor elementum. Morbi at suscipit erat. Etiam ante eros, viverra quis sodales in, dictum sit amet purus. Vivamus quis orci congue, dignissim nisl sit amet, sagittis elit. Nullam a nunc tempor, placerat nulla nec, hendrerit tortor. Nullam vestibulum laoreet sollicitudin.</p>
-            </div> 
-            <div class="image-block">
-                <div class="image-block_content">
-                    <p>Duloc</p>
-                </div>
-            </div>
-        </div>   
-    </body>
-    
-    
-
-    <menu>Zajímavá místa Dulocu</menu>
-    <div class="menu">
-        <p>1</p>
-        <p>2</p>
-        <p>3</p>
-        <p>4</p>
-        <p>5</p>
-        <p>6</p>
-        <p>7</p>
+    <main>
+        <h1>Kaple svatého Jana Nepomuckého</h1>
+            <section class="odstavec">
+                <h2 class="h21">Něco o kapli</h2>
+                <div>Barokní kaple sv. Jana Nepomuckého je nepřehlédnutelnou dominantou Letohradu 
+                i oblíbeným poutním místem, které se tyčí nad městem. Zdejší unikátní pětiboká 
+                stavba obklopená ambity a lipovou alejí nabízí nejen duchovní ztišení a bohatou 
+                historii, ale také jedinečný výhled na panorama Orlických hor.</div>
+            </section>
+            <section class="odstavec2">                
+                <div>Ať už přijíždíte jako poutníci za duchovním ztišením, milovníci barokní architektury, 
+                    nebo jen hledáte klidné místo k odpočinku, Kopeček vás přivítá svou neopakovatelnou atmosférou. 
+                    Zde, v tichu pod korunami staletých lip a v náručí unikátních ambitů, plyne čas jiným tempem. 
+                    Přijďte načerpat energii a vychutnat si jeden z nejkrásnějších pohledů na krajinu Orlických hor.</div>
+                <h2 class="h22">Nebojte se přijet</h2>
+            </section>            
+            <section class="odstavec">
+                <h2 class="h21">Proč kapli navštívit</h2>
+                <ul> 
+                    <li><strong>Unikátní barokní architektura</strong>: Pětiboký půdorys s pěti kaplemi a věžemi symbolizuje pět hvězd svatého Jana Nepomuckého.</li>
+                    <li><strong>Tradiční Kopečková pouť</strong>: Jedna z největších a nejznámějších poutí v regionu s několikatsetletou tradicí.</li>
+                    <li><strong>Památná lipová alej</strong>: Historická přístupová cesta od zámku k kapli lemovaná staletými lípami.</li>
+                    <li><strong>Místo pro duchovní i kulturní život</strong>: Mše svaté, koncerty vážné hudby a večerní prohlídky.</li>
+                </ul> 
+            </section>
+                    
+    </main>
+    <footer>                          
+                <ul>
+                    <li>Lokalita: Kopeček, 561 51 Letohrad</li>
+                    <li>Přístupnost: Pěšky od zámku - do kopečka (15min)</li>
+                    <li><a href="https://www.letohrad.eu/" target="_blank">Město Letohrad</a></li>
+                </ul>
+                <ul>
+                    <li>Otevírací doba: Aktuálně zavřeno, probíhá rekonstrukce</li>
+                    <li>Pravidelné mše: Poutní mše v květnu, 8:30 a 10:00</li>
+                    <li><a href="https://letohradfarnost.cz/" target="_blank">Farnost Letohrad</a></li>
+                </ul>
+                
+    </footer>
     </div>
 </body>
 </html>
